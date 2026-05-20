@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Crumbs | Modern Bakery</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site header and navigation -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Sweet <span>Crumbs</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="gallery.html">Cake Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="order.html" class="nav-cta">Order Form</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Freshly baked with love</p>
+        <h1>Sweet Crumbs</h1>
+        <p>Dark, dreamy bakery treats with soft pink details, handcrafted cakes, and celebration-ready desserts.</p>
+        <div class="hero-actions">
+          <a href="order.html" class="btn btn-primary">Order a Custom Cake</a>
+          <a href="gallery.html" class="btn btn-ghost">View Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured cake slider -->
+    <section class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Signature favorites</p>
+        <h2>Today behind the glass</h2>
+      </div>
+      <div class="slider reveal" aria-label="Featured bakery image slider">
+        <button class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1400&q=80" alt="Chocolate layer cake with berries">
+          <div class="slide-caption">
+            <h3>Velvet Chocolate Bloom</h3>
+            <p>Deep cocoa sponge, berry cream, and satin ganache.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=1400&q=80" alt="Pink frosted cupcakes">
+          <div class="slide-caption">
+            <h3>Rose Cupcake Box</h3>
+            <p>Fluffy vanilla cupcakes finished with blush buttercream.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1400&q=80" alt="Macarons and pastries">
+          <div class="slide-caption">
+            <h3>Midnight Macarons</h3>
+            <p>Elegant almond shells with seasonal cream fillings.</p>
+          </div>
+        </div>
+        <button class="slider-btn next" aria-label="Next slide">&#10095;</button>
+        <div class="slider-dots" aria-label="Slider navigation"></div>
+      </div>
+    </section>
+
+    <!-- Bakery highlights -->
+    <section class="section split-section">
+      <div class="split-image reveal">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80" alt="Fresh croissants on a bakery counter">
+      </div>
+      <div class="split-copy reveal">
+        <p class="eyebrow">Small batch magic</p>
+        <h2>From first crumb to final ribbon</h2>
+        <p>Every Sweet Crumbs bake is made in small batches, layered with balanced flavors, and styled for beautiful celebrations.</p>
+        <div class="feature-grid">
+          <article>
+            <strong>Custom designs</strong>
+            <span>Colors, flavors, florals, themes, and toppers.</span>
+          </article>
+          <article>
+            <strong>Fresh ingredients</strong>
+            <span>Real butter, fruit fillings, and premium chocolate.</span>
+          </article>
+          <article>
+            <strong>Event ready</strong>
+            <span>Birthday, bridal, baby shower, and corporate cakes.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer reviews -->
+    <section class="section reviews-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Customer reviews</p>
+        <h2>Sweet words from happy people</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The cake looked like art and tasted even better. The raspberry filling was perfect."</p>
+          <h3>Priya M.</h3>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Sweet Crumbs made our anniversary cake feel personal, elegant, and so fresh."</p>
+          <h3>Jordan L.</h3>
+        </article>
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Beautiful packaging, quick replies, and the cupcakes vanished in ten minutes."</p>
+          <h3>Ana R.</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="cta-band reveal">
+      <h2>Ready for something unforgettable?</h2>
+      <p>Tell us your date, flavor dreams, and celebration style.</p>
+      <a href="order.html" class="btn btn-primary">Start Your Order</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Sweet Crumbs. Baked fresh daily.</p>
+    <div class="social-icons" aria-label="Social media links">
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 12 16a4.5 4.5 0 0 1 0-9Zm0 2A2.5 2.5 0 1 0 12 14a2.5 2.5 0 0 0 0-5Zm5.25-2.25a1 1 0 1 1-1 1 1 1 0 0 1 1-1Z"/></svg>
+      </a>
+      <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a5 5 0 0 0-5 5v3H6v4h3v6h4v-6h3l1-4h-4V9a1 1 0 0 1 1-1Z"/></svg>
+      </a>
+      <a href="#" aria-label="Pinterest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2a9.8 9.8 0 0 0-3.6 18.9 8.2 8.2 0 0 1 .1-2.8l1.1-4.5a3.4 3.4 0 0 1-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4a1.6 1.6 0 0 0 1.7 2c2 0 3.4-2.6 3.4-5.6 0-2.3-1.6-4-4.5-4a5.1 5.1 0 0 0-5.3 5.1 3.1 3.1 0 0 0 .7 2.1.6.6 0 0 1 .2.7l-.2.9c-.1.3-.3.5-.7.3-1.3-.5-2-2-2-3.7 0-2.7 2.3-6 7-6 3.8 0 6.3 2.8 6.3 5.8 0 3.9-2.2 6.8-5.4 6.8a2.9 2.9 0 0 1-2.4-1.2l-.7 2.6a10 10 0 1 0 2.4-19.7Z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
